@@ -1,0 +1,30 @@
+{
+  "Name": "Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Judith Nicolas",
+    "Geneviève Albouy",
+    "Brad R. King"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.6642860",
+      "URL": "https://zenodo.org/records/6642860"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1101/2021.09.02.458683",
+    "https://zenodo.org/records/6642860",
+    "https://doi.org/10.7554/elife.73930",
+    "https://doi.org/10.7554/elife.73930.sa0",
+    "https://doi.org/10.7554/elife.73930.sa1",
+    "https://doi.org/10.7554/elife.73930.sa2"
+  ],
+  "EthicsApprovals": [
+    "Participants gave written informed consent before participating in this research protocol, approved by the local Ethics Committee (B322201525025) and conducted according to the declaration of World Medical Association, 2013. (https://doi.org/10.1101/2021.09.02.458683)"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

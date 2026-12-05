@@ -1,0 +1,14 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Fz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+Cz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+Pz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+Oz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+C3	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+C4	EEG	uV	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+EOGL	EOG	uV	0.0	250.0	ElectroOculoGram	500.0	good	n/a
+EOGR	EOG	uV	0.0	250.0	ElectroOculoGram	500.0	good	n/a
+EOGU	EOG	uV	0.0	250.0	ElectroOculoGram	500.0	good	n/a
+EOGD	EOG	uV	0.0	250.0	ElectroOculoGram	500.0	good	n/a
+EMG1	EMG	uV	0.0	250.0	ElectroMyoGram	500.0	good	n/a
+EMG2	EMG	uV	0.0	250.0	ElectroMyoGram	500.0	good	n/a
+REF2	MISC	uV	0.0	250.0	Miscellaneous	500.0	good	n/a
