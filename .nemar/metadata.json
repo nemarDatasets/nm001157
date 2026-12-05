@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves",
-  "description": "Polysomnographic EEG recorded during a 90-minute daytime nap in which sounds were played, from a study of motor memory consolidation. The study examined how sigma oscillations, depending on their temporal coordination with slow waves, protect or reinstate motor memory. This BIDS deposit contains 18 BrainVision recordings (one per subject label) converted from the original Zenodo release. It is a subset of the study's participants: the associated paper reports 34 participants recruited and 24 analysed.",
-  "methods_description": "Participants were offered a 90-minute nap monitored with polysomnography, during which sounds were played. EEG was recorded with Brain Products BrainVision equipment at 1000 Hz (500 Hz for one participant). Markers are provided in events.tsv.",
+  "description": "EEG recordings from 18 participants who took a 90-minute nap monitored with polysomnography, during which sounds were played as part of a targeted memory reactivation study of motor learning. The dataset supports analysis of how sigma oscillations and their temporal coordination with slow waves protect or reinstate motor memory. It is a BIDS conversion of the original Zenodo release, with BrainVision recordings retained signal-identical. The deposit holds 18 recordings, a subset of the 24 participants analysed in the associated paper (34 were recruited).",
+  "methods_description": "EEG was recorded with Brain Products BrainVision equipment during a monitored 90-minute nap with polysomnography while sounds were played. Sampling rate was 1000 Hz (500 Hz for one participant). Markers are provided in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,19 +28,19 @@
       "term": "sleep"
     },
     {
-      "term": "nap"
-    },
-    {
       "term": "motor memory"
     },
     {
-      "term": "sigma oscillations"
+      "term": "sleep spindles"
     },
     {
       "term": "slow waves"
     },
     {
       "term": "targeted memory reactivation"
+    },
+    {
+      "term": "memory consolidation"
     }
   ],
   "related_identifiers": [
@@ -96,10 +96,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bdc9267798df7a8b0bf8cfb714d84547c696b273ce00d16b339e18b0d98bf87a"
+  "source_hash": "d3138a16c586e9c19dc938fc7d8737d24c71ef0dfc66bdb63777174c174d08bf"
 }
