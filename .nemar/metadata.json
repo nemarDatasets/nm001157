@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves",
-  "description": "This dataset contains EEG polysomnography recordings of a 90-minute daytime nap from 18 subject labels, converted to BIDS from a Zenodo release. It accompanies a study of how sigma oscillations, depending on their temporal coordination with slow waves, protect or reinstate motor memory during sleep with sound cueing. The associated paper reports 34 participants recruited and 24 analysed, so the 18 recordings deposited here are fewer than the analysed sample. Recordings were acquired with Brain Products amplifiers at 500 Hz.",
-  "methods_description": "Participants were offered a 90-minute nap monitored with polysomnography, during which sounds were played. EEG was recorded in BrainVision format at 500 Hz, with sleep scoring by a sleep technician and behavioral logs of cues and responses collected for each task.",
+  "description": "Polysomnographic EEG recorded during a 90-minute daytime nap in which sounds were played, from a study of motor memory consolidation. The study examined how sigma oscillations, depending on their temporal coordination with slow waves, protect or reinstate motor memory. This BIDS deposit contains 18 BrainVision recordings (one per subject label) converted from the original Zenodo release. It is a subset of the study's participants: the associated paper reports 34 participants recruited and 24 analysed.",
+  "methods_description": "Participants were offered a 90-minute nap monitored with polysomnography, during which sounds were played. EEG was recorded with Brain Products BrainVision equipment at 1000 Hz (500 Hz for one participant). Markers are provided in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,9 +25,10 @@
       "term": "EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "sleep"
+    },
+    {
+      "term": "nap"
     },
     {
       "term": "motor memory"
@@ -40,9 +41,6 @@
     },
     {
       "term": "targeted memory reactivation"
-    },
-    {
-      "term": "polysomnography"
     }
   ],
   "related_identifiers": [
@@ -103,5 +101,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "04e8f50e57c9a8c95a67ae7660c0398d2dac149cc2af97cfe9f55f42d729b226"
+  "source_hash": "bdc9267798df7a8b0bf8cfb714d84547c696b273ce00d16b339e18b0d98bf87a"
 }
