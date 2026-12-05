@@ -1,0 +1,104 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Judith Nicolas": {
+      "orcid": "0000-0002-7142-1449",
+      "affiliations": [
+        {
+          "name": "KU Leuven"
+        }
+      ]
+    },
+    "Geneviève Albouy": {
+      "orcid": "0000-0002-5437-023X"
+    },
+    "Brad R. King": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6642860",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2021.09.02.458683",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7554/elife.73930",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7554/elife.73930.sa0",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.7554/elife.73930.sa1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.7554/elife.73930.sa2",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001157",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001157",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.78 GB (37 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Nap EEG recordings from 18 participants collected for a study of how sleep sigma oscillations, depending on their temporal coordination with slow waves, protect or reinstate motor memory. The data are a BIDS conversion of the Zenodo release and include BrainVision EEG recordings of an experimental nap. The upstream record also holds sleep scores, surveys and behavioral logs, which are not part of this BIDS deposit.",
+  "methods_description": "EEG was recorded during an experimental nap with a Brain Products system at 500 Hz and is deposited here as BrainVision files (.vhdr, .vmrk, .eeg). Sleep scores, surveys and behavioral cue/response logs exist in the upstream Zenodo record but are not part of this BIDS deposit. Participants gave written informed consent under local Ethics Committee approval.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "sleep spindles"
+    },
+    {
+      "term": "slow waves"
+    },
+    {
+      "term": "motor memory consolidation"
+    },
+    {
+      "term": "nap"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    }
+  ],
+  "source_hash": "a0760d7b763d0de1599cf4efdfef84328bff7d5e194026f4374a0cf5b913463b"
+}
