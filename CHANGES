@@ -1,3 +1,10 @@
+1.0.3 2026-12-05
+  - README: sampling frequency stated per recording (1000 Hz in 17, 500 Hz in sub-01).
+  - README: OL_05 (data file without header and markers) named as not converted; subject and task label provenance stated precisely; upstream record description quoted and its non-deposited files named.
+  - template CapTrak electrode and coordinate-system files removed (quarantined).
+  - EthicsApprovals: sentence of the paper without the appended URL.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - task label `nap` replaces the placeholder `ol` (taken from the associated paper (eLife 10.7554/eLife.73930: participants were offered a 90-min nap monitored with polysomnography during which sounds were played); the upstream file names read OL_<number>, the prefix OL occurs in every file name and the analysis repository named in the paper is MotorMemory_OpenLoop_TMR, so OL is treated as a study prefix and not as a task name. The paper reports 34 participants recruited and 24 analysed; the upstream record holds 18 recordings, one per subject label.).
   - README: states where the task label comes from.
