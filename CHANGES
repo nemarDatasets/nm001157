@@ -1,3 +1,6 @@
+1.0.4 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.3 2026-12-05
   - README: sampling frequency stated per recording (1000 Hz in 17, 500 Hz in sub-01).
   - README: OL_05 (data file without header and markers) named as not converted; subject and task label provenance stated precisely; upstream record description quoted and its non-deposited files named.

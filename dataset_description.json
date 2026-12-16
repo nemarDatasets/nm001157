@@ -5,7 +5,7 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Judith Nicolas",
-    "Geneviève Albouy",
+    "Genevi\u00e8ve Albouy",
     "Brad R. King"
   ],
   "SourceDatasets": [
@@ -25,7 +25,7 @@
   "EthicsApprovals": [
     "Participants gave written informed consent before participating in this research protocol, approved by the local Ethics Committee (B322201525025) and conducted according to the declaration of World Medical Association, 2013."
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "DatasetDOI": "10.82901/nemar.nm001157"
 }
