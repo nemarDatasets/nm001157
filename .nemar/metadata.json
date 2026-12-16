@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves",
-  "description": "EEG recordings from 18 participants who took a 90-minute nap monitored with polysomnography, during which sounds were played as part of a targeted memory reactivation study of motor learning. The dataset supports analysis of how sigma oscillations and their temporal coordination with slow waves protect or reinstate motor memory. It is a BIDS conversion of the original Zenodo release, with BrainVision recordings retained signal-identical. The deposit holds 18 recordings, a subset of the 24 participants analysed in the associated paper (34 were recruited).",
-  "methods_description": "EEG was recorded with Brain Products BrainVision equipment during a monitored 90-minute nap with polysomnography while sounds were played. Sampling rate was 1000 Hz (500 Hz for one participant). Markers are provided in events.tsv.",
+  "description": "Overnight-style nap polysomnography EEG from 18 participants who were offered a 90-minute nap during which sounds were played, collected to study motor memory consolidation. The study examines how sigma oscillations protect or reinstate motor memory depending on their temporal coordination with slow waves. This is a BIDS conversion of a Zenodo release, with BrainVision recordings preserved signal-identically.",
+  "methods_description": "Participants were offered a 90-minute nap monitored with polysomnography (BrainVision EEG, mostly 1000 Hz, one participant at 500 Hz) while sounds were played. Sleep was scored by a sleep technician in the upstream release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,22 +25,26 @@
       "term": "EEG"
     },
     {
-      "term": "sleep"
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     },
     {
       "term": "motor memory"
     },
     {
-      "term": "sleep spindles"
+      "term": "sigma oscillations"
     },
     {
       "term": "slow waves"
     },
     {
       "term": "targeted memory reactivation"
-    },
-    {
-      "term": "memory consolidation"
     }
   ],
   "related_identifiers": [
@@ -52,7 +56,7 @@
     {
       "identifier": "10.1101/2021.09.02.458683",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.7554/elife.73930",
@@ -102,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d3138a16c586e9c19dc938fc7d8737d24c71ef0dfc66bdb63777174c174d08bf"
+  "source_hash": "1fbc3c6345cdcb61c211e3778305f1dfeb3b3ea06773727ec865e6857d5aedd4"
 }
